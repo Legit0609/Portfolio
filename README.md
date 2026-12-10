@@ -1,7 +1,9 @@
 # Portfolio
 # Environmental Engineering | GIS | Remote Sensing | Geospatial Analysis
 
-Welcome to my portfolio!
+Welcome to my portfolio! 
+
+You cann acces my html website hosted on github via this link https://legit0609.github.io/Portfolio/
 
 I am an Environmental Engineer (M.Eng.) with a strong interest in geospatial analysis, remote sensing and the application of computational methods to environmental research. My academic background combines environmental sciences with practical experience in GIS, spatial data processing, hydrology and environmental monitoring.
 
